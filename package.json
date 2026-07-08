@@ -1,0 +1,18 @@
+{
+  "name": "vision-ai-webcam-analyzer",
+  "version": "1.0.0",
+  "description": "Frontend single-page webcam capture & image analysis using Tailwind CSS v4.0",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve ./"
+  },
+  "keywords": [
+    "webcam",
+    "analyzer",
+    "tailwind-css",
+    "glassmorphism",
+    "vision-ai"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
